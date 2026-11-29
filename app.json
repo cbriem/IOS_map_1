@@ -1,0 +1,46 @@
+{
+  "expo": {
+    "name": "Where in Pittsburgh am I?",
+    "slug": "where-in-pittsburgh",
+    "description": "Shows which City of Pittsburgh neighborhood or Allegheny County municipality you're in. By Christopher Briem.",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "icon": "./assets/icon.png",
+    "userInterfaceStyle": "light",
+    "ios": {
+      "bundleIdentifier": "com.briem.whereinpittsburgh",
+      "supportsTablet": false,
+      "infoPlist": {
+        "CFBundleDisplayName": "Where in Pgh",
+        "NSHumanReadableCopyright": "© 2026 Christopher Briem",
+        "NSLocationWhenInUseUsageDescription": "Your location is used to show which Pittsburgh neighborhood or Allegheny County municipality you're in. It never leaves your phone.",
+        "ITSAppUsesNonExemptEncryption": false
+      },
+      "buildNumber": "1"
+    },
+    "plugins": [
+      [
+        "expo-location",
+        {
+          "locationWhenInUsePermission": "Your location is used to show which Pittsburgh neighborhood or Allegheny County municipality you're in. It never leaves your phone."
+        }
+      ],
+      [
+        "expo-splash-screen",
+        {
+          "image": "./assets/splash-icon.png",
+          "imageWidth": 280,
+          "resizeMode": "contain",
+          "backgroundColor": "#000000"
+        }
+      ]
+    ],
+    "extra": {
+      "author": "Christopher Briem",
+      "dataSources": [
+        "City of Pittsburgh Department of City Planning, neighborhood boundaries",
+        "U.S. Census Bureau TIGER/Line county subdivisions"
+      ]
+    }
+  }
+}
